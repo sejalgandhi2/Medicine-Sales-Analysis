@@ -1,9 +1,9 @@
 [![Open In Power Bi](https://img.shields.io/badge/open_in_power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://app.powerbi.com/view?r=eyJrIjoiMTQ1YjJiODctNmJjMS00NGYwLWFjMWEtNGE5YzdkYWUyYzIwIiwidCI6ImFlZDI3MWNkLTYzOTgtNDllZi1hOWNmLTQ4NDIyMTAxZTE0ZSIsImMiOjEwfQ%3D%3D)
 
-# Pharmaceutical Sales Analysis
-In this ‘Data Analysis’ project, we’ll analyze a global Pharmaceutical Manufacturing Company's raw sales data and draw meaningful insights.
+# Medicine Sales Analysis
+In this ‘Data Analysis’ project, we’ll analyze a global Medicine Manufacturing Company's raw sales data and draw meaningful insights.
 
-<img src="https://github.com/sssingh/pharmaceutical-sales-analysis-powerbi/blob/main/images/pharma-title-image.png?raw=true" width="1000" height="500" />
+<img src="https://github.com/sssingh/Medicine-sales-analysis-powerbi/blob/main/images/pharma-title-image.png?raw=true" width="1000" height="500" />
 
 ## Features
 ⚡PowerBI Desktop   
@@ -23,7 +23,7 @@ In this ‘Data Analysis’ project, we’ll analyze a global Pharmaceutical Man
 
 
 ## Introduction
-* `Datamatrix-ml Pharmaceuticals` is one of the leading Pharmaceutical Manufacturing companies with a global presence. 
+* `Datamatrix-ml Medicines` is one of the leading Medicine Manufacturing companies with a global presence. 
 * Their Markets are divided into different regions across the world. One of those regions manages the German and Poland Markets. 
 * Company does not sell directly to customers. Instead, they work with a couple of Distributors in all their regions. 
 * They have an agreement with each distributor to share their Sales Data. This is to enable them to gain insights up to the retail level. This data is made available to them in CSV format.
@@ -39,7 +39,7 @@ DM-DA01-REQ-3|Head of Sales|A detailed report of `sales by sales-team split by p
 ***Table-1 : Requirements***
 
 ## Dataset
-The dataset is sourced from each distributor. It contains Pharmaceutical Manufacturing Company’s, Wholesale-Retail Data. The field description of the raw data is given below. The raw dataset `pharma-data.csv` can be downloaded from [here](https://drive.google.com/file/d/1npKF_C2tG5psY-at4wvpEgh6T-7KHxEZ/view?usp=share_link)
+The dataset is sourced from each distributor. It contains Medicine Manufacturing Company’s, Wholesale-Retail Data. The field description of the raw data is given below. The raw dataset `pharma-data.csv` can be downloaded from [here](https://drive.google.com/file/d/1npKF_C2tG5psY-at4wvpEgh6T-7KHxEZ/view?usp=share_link)
 
 |Field|Description|
 |:---|:--|
@@ -93,7 +93,7 @@ The provided dataset was relatively clean and well organized; hence only a littl
 * The provided data is in a single table format. The exploration revealed that it contains both categorical (`dimensions`) and numeric (`facts`) data. 
 * We build a data model where dimensions and facts are separated, then they are linked together by logical relationship to form a `star schema.` The resultant data model is shown below...
 
-<img src="https://github.com/sssingh/pharmaceutical-sales-analysis-powerbi/blob/main/images/data-model.png?raw=true"/>
+<img src="https://github.com/sssingh/Medicine-sales-analysis-powerbi/blob/main/images/data-model.png?raw=true"/>
 
 The tables with the prefix `DIM` are dimension tables, and `FACT` is the fact table.
 
@@ -103,17 +103,17 @@ Three interactive reports/dashboards (report pages) will be created to implement
 #### 1. Executive Summary Report [DM-DA01-SOL-1]
 This high-level report shows the overall sales figures and elements at a glance.
 
-<img src="https://github.com/sssingh/pharmaceutical-sales-analysis-powerbi/blob/main/images/exec-summary-page.png?raw=true"/>
+<img src="https://github.com/sssingh/Medicine-sales-analysis-powerbi/blob/main/images/exec-summary-page.png?raw=true"/>
 
 #### 2. Distributor & Customer Analysis Report [DM-DA01-SOL-2]
 This more granular detailed report analyses data from the company distributors' and customers' perspectives. Sales by the distributor can be drilled down to specific product levels.
  
- <img src="https://github.com/sssingh/pharmaceutical-sales-analysis-powerbi/blob/main/images/dist-cust-analysis-page.png?raw=true"/>
+ <img src="https://github.com/sssingh/Medicine-sales-analysis-powerbi/blob/main/images/dist-cust-analysis-page.png?raw=true"/>
  
  #### 3. Sales  Team Performance Report [DM-DA01-SOL-3] 
  This is another detailed report that analyses the performance of the company's sales team. Sales by the sales team can be drilled down to product class and specific product levels.
  
- <img src="https://github.com/sssingh/pharmaceutical-sales-analysis-powerbi/blob/main/images/sales-team-perform-page.png?raw=true"/>
+ <img src="https://github.com/sssingh/Medicine-sales-analysis-powerbi/blob/main/images/sales-team-perform-page.png?raw=true"/>
 
 ## How To Use
 ### Read-only direct access via the web (Recommended)
@@ -126,4 +126,4 @@ If you have PowerBI desktop installed, download the `pharma-analysis.pbix` from 
 ## Credits
 - Dataset sourced from [Foresight BI](https://foresightbi.com.ng/practice-data/3-datasets-for-your-portfolio/)
 
-[Back To The Top](#pharmaceutical-sales-analysis)
+[Back To The Top](#Medicine-sales-analysis)
